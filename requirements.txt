@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn>=0.30
+asyncpg>=0.31,<1
+python-jose[cryptography]>=3.5.0
+requests>=2.32.4            # 2.32.0 and 2.32.4 fix CVE-2024-35195 and CVE-2024-47081
+pydantic-settings>=2.7
+fastapi-mcp>=0.4,<0.5   # 0.4 is the latest; 0.x versions may change between minors, so upgrade on purpose
+mcp>=1.12,<2             # fastapi-mcp 0.4 crashes with mcp 2.x
+tzdata                   # time zones for cron_job.py, also where the system has none

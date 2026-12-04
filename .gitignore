@@ -1,0 +1,65 @@
+# --- Virtual Environments ---
+.env
+.venv
+env/
+venv/
+ENV/
+bin/
+lib/
+
+# --- Python Bytecode & Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# --- Distribution / Packaging ---
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Installer Logs & Configs ---
+pip-log.txt
+pip-delete-this-directory.txt
+pyproject.toml.user
+
+# --- Unit Testing & Coverage ---
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# --- IDEs & Editors (VS Code, PyCharm) ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Local Environment Variables (Keep sensitive data out of git!) ---
+.env
+.env.local
+
+Claude outputs/

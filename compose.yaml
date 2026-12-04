@@ -1,0 +1,87 @@
+services:
+  db-init:
+    build: .
+    container_name: api-db-init
+    env_file: .env
+    environment:
+      - CREATE_SYSTEM_KEY=true
+      - APP_ENV=development
+    networks:
+      - shared
+    entrypoint: python
+    command: db_init.py
+    profiles: [init]  # Run with: docker compose --profile init up db-init
+  db-seed:
+    build: .
+    container_name: api-db-seed
+    env_file: .env
+    environment:
+      - APP_ENV=development         # always the test database (dbappdev); db_seed.py refuses live
+      - SEED_STEP                   # team | users | both (default both), passed through from the shell
+      - SEED_SCALE                  # optional, e.g. 0.1 for a small step 2
+    networks:
+      - shared
+    entrypoint: python
+    command: db_seed.py
+    profiles: [seed]  # Run with: docker compose --profile seed run --rm db-seed  (after db-init)
+  api:
+    build: .
+    container_name: api
+    env_file: .env
+    environment:
+      - APP_ENV=live
+    #restart: unless-stopped
+    networks:
+      - shared
+  api-dev:
+    build: .
+    container_name: api-dev
+    env_file: .env
+    environment:
+      - APP_ENV=development
+    #restart: unless-stopped
+    networks:
+      - shared
+    #ports:
+    #  - "3003:8000"        # use "127.0.0.1:3003:8000" if only this machine (Postman, a proxy here) calls it
+    # Proxy headers are trusted only from FORWARDED_ALLOW_IPS (set it in .env; see the dockerfile)
+  cloudflared-db:
+    image: cloudflare/cloudflared:latest
+    container_name: postgres
+    profiles: [debug]
+    restart: unless-stopped
+    networks:
+      - shared
+    command: access tcp --hostname postgres.zolverz.com --url 0.0.0.0:5432
+
+  # Local debugging only. Start with: docker compose up --build api-debug
+  # Uses the same host port as "api", so don't run both at once.
+  api-debug:
+    extends:
+      service: api
+    profiles: [debug]
+    container_name: api-debug
+    environment:
+      WEB_CONCURRENCY: "1"   # overrides .env: one process makes breakpoints predictable
+    command:
+      - sh
+      - -c
+      - >
+        pip install --quiet --user debugpy &&
+        exec python -Xfrozen_modules=off -m debugpy --listen 0.0.0.0:5678
+        -m uvicorn main:app --host 0.0.0.0 --port 8000
+        --proxy-headers
+    ports:
+      - "127.0.0.1:5678:5678"
+    volumes:   # only the code, so edits apply after a restart; a new .py file in api/ needs its own line
+      - ./main.py:/app/main.py:ro
+      - ./config.py:/app/config.py:ro
+      - ./db.py:/app/db.py:ro
+      - ./schemas.py:/app/schemas.py:ro
+      - ./mcp_server.py:/app/mcp_server.py:ro
+      - ./access.py:/app/access.py:ro
+      - ./routers:/app/routers:ro
+
+networks:
+  shared:
+    external: true
