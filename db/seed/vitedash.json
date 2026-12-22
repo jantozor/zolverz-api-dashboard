@@ -1,0 +1,3545 @@
+{
+  "CHAT_PEOPLE": [
+    {
+      "id": "emma",
+      "name": "Emma Wilson",
+      "role": "Product Designer",
+      "status": "online",
+      "email": "emma@vitedash.dev",
+      "phone": "+1 415 555 0132",
+      "location": "San Francisco, CA",
+      "timezone": "America/Los_Angeles",
+      "bio": "Designing calm interfaces for busy people. Owns the design system."
+    },
+    {
+      "id": "liam",
+      "name": "Liam Carter",
+      "role": "Frontend Engineer",
+      "status": "online",
+      "email": "liam@vitedash.dev",
+      "phone": "+1 512 555 0198",
+      "location": "Austin, TX",
+      "timezone": "America/Chicago",
+      "bio": "React, accessibility, and a little too much coffee."
+    },
+    {
+      "id": "olivia",
+      "name": "Olivia Chen",
+      "role": "Backend Engineer",
+      "status": "away",
+      "email": "olivia@vitedash.dev",
+      "phone": "+1 206 555 0176",
+      "location": "Seattle, WA",
+      "timezone": "America/Los_Angeles",
+      "bio": "APIs, databases, and the occasional midnight bug hunt."
+    },
+    {
+      "id": "noah",
+      "name": "Noah Patel",
+      "role": "QA Engineer",
+      "status": "offline",
+      "lastSeenMinutes": 95,
+      "email": "noah@vitedash.dev",
+      "phone": "+1 312 555 0154",
+      "location": "Chicago, IL",
+      "timezone": "America/Chicago",
+      "bio": "If it can break, I will find it first."
+    },
+    {
+      "id": "ava",
+      "name": "Ava Martinez",
+      "role": "Marketing Lead",
+      "status": "busy",
+      "email": "ava@vitedash.dev",
+      "phone": "+1 646 555 0111",
+      "location": "New York, NY",
+      "timezone": "America/New_York",
+      "bio": "Turning launches into stories worth sharing."
+    },
+    {
+      "id": "william",
+      "name": "William Turner",
+      "role": "DevOps Engineer",
+      "status": "offline",
+      "lastSeenMinutes": 1440,
+      "email": "william@vitedash.dev",
+      "phone": "+1 303 555 0187",
+      "location": "Denver, CO",
+      "timezone": "America/Denver",
+      "bio": "Keeping the lights on, one deploy at a time."
+    },
+    {
+      "id": "sophia",
+      "name": "Sophia Lee",
+      "role": "Customer Success",
+      "status": "online",
+      "email": "sophia@vitedash.dev",
+      "phone": "+44 20 5555 0142",
+      "location": "London, UK",
+      "timezone": "Europe/London",
+      "bio": "Making sure every customer gets an answer within the hour."
+    }
+  ],
+  "CHAT_CONVERSATIONS": [
+    {
+      "id": "c-design",
+      "type": "group",
+      "name": "Design Team",
+      "topic": "Everything about the 3.0 redesign",
+      "memberIds": [
+        "emma",
+        "liam",
+        "ava"
+      ],
+      "pinned": true,
+      "muted": false,
+      "unread": 3,
+      "messages": [
+        {
+          "id": "m1",
+          "senderId": "emma",
+          "text": "Morning all. New dashboard mockups are up.",
+          "minutesAgo": 1550
+        },
+        {
+          "id": "m2",
+          "senderId": "emma",
+          "text": "Dashboard redesign, round two",
+          "attachment": {
+            "name": "dashboard-v2.fig",
+            "size": 4404019,
+            "kind": "design"
+          },
+          "minutesAgo": 1549
+        },
+        {
+          "id": "m3",
+          "senderId": "me",
+          "text": "These look great. The KPI tiles with sparklines are a big step up.",
+          "minutesAgo": 1530,
+          "reactions": [
+            {
+              "emoji": "🙏",
+              "by": [
+                "emma"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "senderId": "liam",
+          "text": "I can start on the chart cards this afternoon.",
+          "minutesAgo": 62
+        },
+        {
+          "id": "m5",
+          "senderId": "ava",
+          "text": "Can we get a dark mode screenshot for the launch post?",
+          "minutesAgo": 18,
+          "reactions": [
+            {
+              "emoji": "👍",
+              "by": [
+                "liam",
+                "emma"
+              ]
+            },
+            {
+              "emoji": "🎉",
+              "by": [
+                "emma"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "m6",
+          "senderId": "emma",
+          "text": "On it. I will drop it here before lunch.",
+          "minutesAgo": 6,
+          "replyTo": "m5"
+        }
+      ]
+    },
+    {
+      "id": "c-emma",
+      "type": "direct",
+      "memberIds": [
+        "emma"
+      ],
+      "pinned": true,
+      "muted": false,
+      "unread": 1,
+      "messages": [
+        {
+          "id": "e1",
+          "senderId": "emma",
+          "text": "Are we still on for the design review?",
+          "minutesAgo": 1510
+        },
+        {
+          "id": "e2",
+          "senderId": "me",
+          "text": "Yes, I moved it to 3pm. Does that work for you?",
+          "minutesAgo": 1505,
+          "status": "read"
+        },
+        {
+          "id": "e3",
+          "senderId": "emma",
+          "text": "Perfect, see you then.",
+          "minutesAgo": 1503
+        },
+        {
+          "id": "e4",
+          "senderId": "emma",
+          "text": "Sharing the accessibility checklist we talked about.",
+          "minutesAgo": 25
+        },
+        {
+          "id": "e5",
+          "senderId": "emma",
+          "text": "Accessibility checklist",
+          "attachment": {
+            "name": "a11y-checklist.pdf",
+            "size": 1258291,
+            "kind": "pdf"
+          },
+          "minutesAgo": 24
+        }
+      ]
+    },
+    {
+      "id": "c-liam",
+      "type": "direct",
+      "memberIds": [
+        "liam"
+      ],
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "messages": [
+        {
+          "id": "l1",
+          "senderId": "liam",
+          "text": "Pushed the fix for the sidebar flicker, can you review?",
+          "minutesAgo": 240
+        },
+        {
+          "id": "l2",
+          "senderId": "me",
+          "text": "On it, checking now.",
+          "minutesAgo": 236,
+          "status": "read"
+        },
+        {
+          "id": "l3",
+          "senderId": "me",
+          "text": "Approved. Nice catch on the reduced motion case.",
+          "minutesAgo": 205,
+          "status": "read",
+          "reactions": [
+            {
+              "emoji": "❤️",
+              "by": [
+                "liam"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c-support",
+      "type": "group",
+      "name": "Customer Support",
+      "topic": "Escalations and customer feedback",
+      "memberIds": [
+        "sophia",
+        "noah",
+        "olivia"
+      ],
+      "pinned": false,
+      "muted": true,
+      "unread": 0,
+      "messages": [
+        {
+          "id": "s1",
+          "senderId": "sophia",
+          "text": "Two customers asked about exporting invoices to CSV.",
+          "minutesAgo": 380
+        },
+        {
+          "id": "s2",
+          "senderId": "olivia",
+          "text": "The endpoint exists, it just is not in the UI yet.",
+          "minutesAgo": 372
+        },
+        {
+          "id": "s3",
+          "senderId": "me",
+          "text": "Let us add it to next sprint. I will write the ticket.",
+          "minutesAgo": 360,
+          "status": "read"
+        }
+      ]
+    },
+    {
+      "id": "c-olivia",
+      "type": "direct",
+      "memberIds": [
+        "olivia"
+      ],
+      "pinned": false,
+      "muted": false,
+      "unread": 0,
+      "messages": [
+        {
+          "id": "o1",
+          "senderId": "olivia",
+          "text": "Thanks for the quick turnaround on the schema review.",
+          "minutesAgo": 2900
+        },
+        {
+          "id": "o2",
+          "senderId": "me",
+          "text": "Any time. Ping me if the migration gives you trouble.",
+          "minutesAgo": 2890,
+          "status": "read"
+        }
+      ]
+    },
+    {
+      "id": "c-noah",
+      "type": "direct",
+      "memberIds": [
+        "noah"
+      ],
+      "pinned": false,
+      "muted": false,
+      "unread": 2,
+      "messages": [
+        {
+          "id": "n1",
+          "senderId": "noah",
+          "text": "Found a regression in the RTL layout on Safari.",
+          "minutesAgo": 130
+        },
+        {
+          "id": "n2",
+          "senderId": "noah",
+          "text": "Can we sync on the QA plan tomorrow?",
+          "minutesAgo": 128
+        }
+      ]
+    }
+  ],
+  "AUTO_REPLIES": [
+    "Got it, thanks for the update.",
+    "That works for me. I will follow up shortly.",
+    "Sounds good, appreciate the heads up.",
+    "Makes sense. Let me check and get back to you.",
+    "Perfect, talk soon.",
+    "Nice, that is exactly what we needed."
+  ],
+  "SALES_CHANNELS": [
+    {
+      "name": "Online store",
+      "share": 0.46
+    },
+    {
+      "name": "Marketplace",
+      "share": 0.24
+    },
+    {
+      "name": "Retail",
+      "share": 0.18
+    },
+    {
+      "name": "Wholesale",
+      "share": 0.12
+    }
+  ],
+  "RECENT_ORDERS": [
+    {
+      "id": "ORD-1048",
+      "customer": "Ava Martinez",
+      "email": "ava@northwind.io",
+      "product": "Studio Wireless Headphones",
+      "amount": 349,
+      "status": "paid",
+      "minutesAgo": 14
+    },
+    {
+      "id": "ORD-1047",
+      "customer": "Noah Patel",
+      "email": "noah@lumen.dev",
+      "product": "Ergonomic Desk Chair",
+      "amount": 489,
+      "status": "shipped",
+      "minutesAgo": 52
+    },
+    {
+      "id": "ORD-1046",
+      "customer": "Olivia Chen",
+      "email": "olivia@acme.co",
+      "product": "Mechanical Keyboard",
+      "amount": 159,
+      "status": "pending",
+      "minutesAgo": 130
+    },
+    {
+      "id": "ORD-1045",
+      "customer": "Liam Carter",
+      "email": "liam@brightpath.com",
+      "product": "4K Monitor 27 inch",
+      "amount": 629,
+      "status": "paid",
+      "minutesAgo": 260
+    },
+    {
+      "id": "ORD-1044",
+      "customer": "Sophia Lee",
+      "email": "sophia@fable.studio",
+      "product": "USB C Docking Station",
+      "amount": 199,
+      "status": "refunded",
+      "minutesAgo": 410
+    },
+    {
+      "id": "ORD-1043",
+      "customer": "James Park",
+      "email": "james@kiteworks.io",
+      "product": "Noise Cancelling Earbuds",
+      "amount": 229,
+      "status": "shipped",
+      "minutesAgo": 720
+    }
+  ],
+  "TOP_PRODUCTS": [
+    {
+      "name": "Studio Wireless Headphones",
+      "category": "Audio",
+      "sold": 412,
+      "revenue": 143788
+    },
+    {
+      "name": "4K Monitor 27 inch",
+      "category": "Displays",
+      "sold": 198,
+      "revenue": 124542
+    },
+    {
+      "name": "Ergonomic Desk Chair",
+      "category": "Furniture",
+      "sold": 176,
+      "revenue": 86064
+    },
+    {
+      "name": "Mechanical Keyboard",
+      "category": "Accessories",
+      "sold": 341,
+      "revenue": 54219
+    },
+    {
+      "name": "USB C Docking Station",
+      "category": "Accessories",
+      "sold": 233,
+      "revenue": 46367
+    }
+  ],
+  "GOALS": [
+    {
+      "key": "revenue",
+      "label": "Monthly revenue",
+      "current": 182400,
+      "target": 220000,
+      "currency": true
+    },
+    {
+      "key": "customers",
+      "label": "New customers",
+      "current": 486,
+      "target": 600
+    },
+    {
+      "key": "nps",
+      "label": "Customer satisfaction",
+      "current": 92,
+      "target": 95,
+      "suffix": "%"
+    }
+  ],
+  "DASHBOARD_ACTIVITY": [
+    {
+      "id": "d-1",
+      "color": "green",
+      "text": "Ava Martinez paid ORD-1048",
+      "minutesAgo": 14
+    },
+    {
+      "id": "d-2",
+      "color": "blue",
+      "text": "Liam Carter published the Q4 roadmap",
+      "minutesAgo": 48
+    },
+    {
+      "id": "d-3",
+      "color": "gray",
+      "text": "Weekly revenue report generated",
+      "minutesAgo": 95
+    },
+    {
+      "id": "d-4",
+      "color": "red",
+      "text": "Refund issued for ORD-1044",
+      "minutesAgo": 410
+    },
+    {
+      "id": "d-5",
+      "color": "green",
+      "text": "Olivia Chen joined the Engineering team",
+      "minutesAgo": 1260
+    }
+  ],
+  "DASHBOARD_TASKS": [
+    {
+      "id": "t-1",
+      "title": "Review the Black Friday campaign",
+      "due": "Today",
+      "done": false
+    },
+    {
+      "id": "t-2",
+      "title": "Approve three pending refunds",
+      "due": "Today",
+      "done": false
+    },
+    {
+      "id": "t-3",
+      "title": "Prepare the Q4 investor update",
+      "due": "Tomorrow",
+      "done": false
+    },
+    {
+      "id": "t-4",
+      "title": "Interview for the support lead role",
+      "due": "Friday",
+      "done": true
+    }
+  ],
+  "FILE_FOLDERS": [
+    {
+      "id": "design",
+      "name": "Design",
+      "color": "#be185d"
+    },
+    {
+      "id": "documents",
+      "name": "Documents",
+      "color": "#1d4ed8"
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing",
+      "color": "#c2410c"
+    },
+    {
+      "id": "engineering",
+      "name": "Engineering",
+      "color": "#0f766e"
+    },
+    {
+      "id": "finance",
+      "name": "Finance",
+      "color": "#a16207"
+    },
+    {
+      "id": "media",
+      "name": "Media",
+      "color": "#6d28d9"
+    }
+  ],
+  "UNLISTED_USAGE": {
+    "doc": 6657199308.8,
+    "image": 15891378995.2,
+    "video": 22978075033.6,
+    "archive": 9771050598.4,
+    "file": 3543348019.2
+  },
+  "FILES": [
+    {
+      "id": "f-1",
+      "name": "dashboard-v3.fig",
+      "folderId": "design",
+      "size": 44040192,
+      "owner": "Emma Wilson",
+      "minutesAgo": 35,
+      "starred": true
+    },
+    {
+      "id": "f-2",
+      "name": "brand-guidelines.pdf",
+      "folderId": "design",
+      "size": 19293798.4,
+      "owner": "Emma Wilson",
+      "minutesAgo": 2880,
+      "starred": false
+    },
+    {
+      "id": "f-3",
+      "name": "icon-set.zip",
+      "folderId": "design",
+      "size": 132120576,
+      "owner": "Liam Carter",
+      "minutesAgo": 10080,
+      "starred": false
+    },
+    {
+      "id": "f-4",
+      "name": "Q4-roadmap.docx",
+      "folderId": "documents",
+      "size": 1258291.2,
+      "owner": "Sheharyar Butt",
+      "minutesAgo": 90,
+      "starred": true
+    },
+    {
+      "id": "f-5",
+      "name": "onboarding-checklist.pdf",
+      "folderId": "documents",
+      "size": 655360,
+      "owner": "Sophia Lee",
+      "minutesAgo": 4320,
+      "starred": false
+    },
+    {
+      "id": "f-6",
+      "name": "meeting-notes.md",
+      "folderId": "documents",
+      "size": 24576,
+      "owner": "Olivia Chen",
+      "minutesAgo": 600,
+      "starred": false
+    },
+    {
+      "id": "f-7",
+      "name": "launch-video.mp4",
+      "folderId": "marketing",
+      "size": 1503238553.6,
+      "owner": "Ava Martinez",
+      "minutesAgo": 1440,
+      "starred": false
+    },
+    {
+      "id": "f-8",
+      "name": "campaign-banner.png",
+      "folderId": "marketing",
+      "size": 3984588.8,
+      "owner": "Ava Martinez",
+      "minutesAgo": 300,
+      "starred": false
+    },
+    {
+      "id": "f-9",
+      "name": "social-calendar.xlsx",
+      "folderId": "marketing",
+      "size": 225280,
+      "owner": "Ava Martinez",
+      "minutesAgo": 5760,
+      "starred": false
+    },
+    {
+      "id": "f-10",
+      "name": "api-spec-v2.pdf",
+      "folderId": "engineering",
+      "size": 2726297.6,
+      "owner": "Olivia Chen",
+      "minutesAgo": 180,
+      "starred": true
+    },
+    {
+      "id": "f-11",
+      "name": "db-backup-nov.tar",
+      "folderId": "engineering",
+      "size": 4509715660.8,
+      "owner": "William Turner",
+      "minutesAgo": 8640,
+      "starred": false
+    },
+    {
+      "id": "f-12",
+      "name": "architecture.png",
+      "folderId": "engineering",
+      "size": 2202009.6,
+      "owner": "Liam Carter",
+      "minutesAgo": 2000,
+      "starred": false
+    },
+    {
+      "id": "f-13",
+      "name": "budget-2027.xlsx",
+      "folderId": "finance",
+      "size": 491520,
+      "owner": "Sheharyar Butt",
+      "minutesAgo": 1200,
+      "starred": false
+    },
+    {
+      "id": "f-14",
+      "name": "invoices-november.zip",
+      "folderId": "finance",
+      "size": 12582912,
+      "owner": "Sophia Lee",
+      "minutesAgo": 3000,
+      "starred": false
+    },
+    {
+      "id": "f-15",
+      "name": "podcast-episode-12.mp3",
+      "folderId": "media",
+      "size": 90177536,
+      "owner": "Ava Martinez",
+      "minutesAgo": 7200,
+      "starred": false
+    },
+    {
+      "id": "f-16",
+      "name": "team-offsite.jpg",
+      "folderId": "media",
+      "size": 6710886.4,
+      "owner": "Noah Patel",
+      "minutesAgo": 14400,
+      "starred": true
+    }
+  ],
+  "REVENUE_SERIES": [
+    {
+      "month": "Jan",
+      "revenue": 42000,
+      "expenses": 28000,
+      "profit": 14000
+    },
+    {
+      "month": "Feb",
+      "revenue": 46500,
+      "expenses": 29400,
+      "profit": 17100
+    },
+    {
+      "month": "Mar",
+      "revenue": 51200,
+      "expenses": 31800,
+      "profit": 19400
+    },
+    {
+      "month": "Apr",
+      "revenue": 48900,
+      "expenses": 33100,
+      "profit": 15800
+    },
+    {
+      "month": "May",
+      "revenue": 57400,
+      "expenses": 34600,
+      "profit": 22800
+    },
+    {
+      "month": "Jun",
+      "revenue": 61800,
+      "expenses": 36200,
+      "profit": 25600
+    },
+    {
+      "month": "Jul",
+      "revenue": 65300,
+      "expenses": 38700,
+      "profit": 26600
+    },
+    {
+      "month": "Aug",
+      "revenue": 63100,
+      "expenses": 39500,
+      "profit": 23600
+    },
+    {
+      "month": "Sep",
+      "revenue": 69700,
+      "expenses": 40100,
+      "profit": 29600
+    },
+    {
+      "month": "Oct",
+      "revenue": 74200,
+      "expenses": 42800,
+      "profit": 31400
+    },
+    {
+      "month": "Nov",
+      "revenue": 81600,
+      "expenses": 45300,
+      "profit": 36300
+    },
+    {
+      "month": "Dec",
+      "revenue": 92400,
+      "expenses": 49100,
+      "profit": 43300
+    }
+  ],
+  "WEEKLY_VISITORS": [
+    {
+      "day": "Mon",
+      "visitors": 3200,
+      "pageViews": 8100
+    },
+    {
+      "day": "Tue",
+      "visitors": 4100,
+      "pageViews": 9600
+    },
+    {
+      "day": "Wed",
+      "visitors": 3800,
+      "pageViews": 9100
+    },
+    {
+      "day": "Thu",
+      "visitors": 4700,
+      "pageViews": 11200
+    },
+    {
+      "day": "Fri",
+      "visitors": 5300,
+      "pageViews": 12800
+    },
+    {
+      "day": "Sat",
+      "visitors": 3100,
+      "pageViews": 7400
+    },
+    {
+      "day": "Sun",
+      "visitors": 2600,
+      "pageViews": 6200
+    }
+  ],
+  "TRAFFIC_SOURCES": [
+    {
+      "name": "Organic search",
+      "value": 4820
+    },
+    {
+      "name": "Direct",
+      "value": 2960
+    },
+    {
+      "name": "Referral",
+      "value": 1740
+    },
+    {
+      "name": "Social",
+      "value": 1180
+    },
+    {
+      "name": "Email",
+      "value": 640
+    }
+  ],
+  "CONVERSION_FUNNEL": [
+    {
+      "stage": "Visited",
+      "value": 12400
+    },
+    {
+      "stage": "Signed up",
+      "value": 4820
+    },
+    {
+      "stage": "Activated",
+      "value": 2640
+    },
+    {
+      "stage": "Subscribed",
+      "value": 1180
+    },
+    {
+      "stage": "Renewed",
+      "value": 720
+    }
+  ],
+  "TEAM_PERFORMANCE": [
+    {
+      "area": "Delivery",
+      "current": 88,
+      "target": 80
+    },
+    {
+      "area": "Quality",
+      "current": 74,
+      "target": 85
+    },
+    {
+      "area": "Support",
+      "current": 92,
+      "target": 90
+    },
+    {
+      "area": "Velocity",
+      "current": 66,
+      "target": 75
+    },
+    {
+      "area": "Planning",
+      "current": 81,
+      "target": 78
+    }
+  ],
+  "KANBAN_COLUMNS": [
+    {
+      "key": "backlog",
+      "title": "Backlog",
+      "color": "#8c8c8c"
+    },
+    {
+      "key": "progress",
+      "title": "In progress",
+      "color": "#1677ff",
+      "limit": 4
+    },
+    {
+      "key": "review",
+      "title": "In review",
+      "color": "#faad14",
+      "limit": 3
+    },
+    {
+      "key": "done",
+      "title": "Done",
+      "color": "#52c41a"
+    }
+  ],
+  "KANBAN_TEAM": [
+    "Emma Wilson",
+    "Liam Carter",
+    "Olivia Chen",
+    "Noah Patel",
+    "Ava Martinez",
+    "William Turner"
+  ],
+  "KANBAN_TASKS": [
+    {
+      "id": "k-1",
+      "title": "Research competitor pricing pages",
+      "status": "backlog",
+      "tag": "Research",
+      "priority": "low",
+      "dueInDays": 12,
+      "assignees": [
+        "Ava Martinez"
+      ],
+      "comments": 2,
+      "checklist": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "k-2",
+      "title": "Set up product analytics events",
+      "status": "backlog",
+      "tag": "Ops",
+      "priority": "medium",
+      "dueInDays": 9,
+      "assignees": [
+        "William Turner",
+        "Olivia Chen"
+      ],
+      "comments": 0,
+      "checklist": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "k-3",
+      "title": "Write the 3.0 launch announcement",
+      "status": "backlog",
+      "tag": "Marketing",
+      "priority": "high",
+      "dueInDays": 5,
+      "assignees": [
+        "Ava Martinez"
+      ],
+      "comments": 5
+    },
+    {
+      "id": "k-4",
+      "title": "Redesign the onboarding flow",
+      "status": "progress",
+      "tag": "Design",
+      "priority": "high",
+      "dueInDays": 3,
+      "assignees": [
+        "Emma Wilson",
+        "Liam Carter"
+      ],
+      "comments": 8,
+      "checklist": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "k-5",
+      "title": "API rate limiting per workspace",
+      "status": "progress",
+      "tag": "Engineering",
+      "priority": "urgent",
+      "dueInDays": 1,
+      "assignees": [
+        "Olivia Chen"
+      ],
+      "comments": 3,
+      "checklist": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "k-6",
+      "title": "Q1 content calendar",
+      "status": "progress",
+      "tag": "Marketing",
+      "priority": "medium",
+      "dueInDays": 6,
+      "assignees": [
+        "Ava Martinez",
+        "Emma Wilson"
+      ],
+      "comments": 1
+    },
+    {
+      "id": "k-7",
+      "title": "Checkout page A/B test",
+      "status": "review",
+      "tag": "Growth",
+      "priority": "high",
+      "dueInDays": -1,
+      "assignees": [
+        "Liam Carter",
+        "Noah Patel"
+      ],
+      "comments": 12,
+      "checklist": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "k-8",
+      "title": "Fix RTL layout on Safari",
+      "status": "review",
+      "tag": "Engineering",
+      "priority": "medium",
+      "dueInDays": 2,
+      "assignees": [
+        "Noah Patel"
+      ],
+      "comments": 4
+    },
+    {
+      "id": "k-9",
+      "title": "Migrate to the new billing provider",
+      "status": "done",
+      "tag": "Engineering",
+      "priority": "high",
+      "dueInDays": -6,
+      "assignees": [
+        "William Turner",
+        "Olivia Chen",
+        "Liam Carter"
+      ],
+      "comments": 21,
+      "checklist": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "k-10",
+      "title": "Refresh landing page copy",
+      "status": "done",
+      "tag": "Marketing",
+      "priority": "low",
+      "dueInDays": -3,
+      "assignees": [
+        "Ava Martinez"
+      ],
+      "comments": 2
+    }
+  ],
+  "MAIL_CONTACTS": [
+    {
+      "name": "Emma Wilson",
+      "email": "emma@vitedash.dev"
+    },
+    {
+      "name": "Liam Carter",
+      "email": "liam@vitedash.dev"
+    },
+    {
+      "name": "Olivia Chen",
+      "email": "olivia@vitedash.dev"
+    },
+    {
+      "name": "Ava Martinez",
+      "email": "ava@vitedash.dev"
+    },
+    {
+      "name": "Sophia Lee",
+      "email": "sophia@vitedash.dev"
+    },
+    {
+      "name": "Noah Patel",
+      "email": "noah@vitedash.dev"
+    }
+  ],
+  "MAILS": [
+    {
+      "id": "mail-1",
+      "folder": "inbox",
+      "from": {
+        "name": "Emma Wilson",
+        "email": "emma@vitedash.dev"
+      },
+      "subject": "Design review notes for the 3.0 dashboard",
+      "body": [
+        "Hi,",
+        "Thanks for joining the review this morning. I have summarised what we agreed so nothing gets lost before the sprint starts.",
+        "The KPI tiles keep their sparklines, the revenue chart moves to the top row, and the sales by channel donut replaces the old gauge cards. We also agreed to drop the hard coded colours in favour of theme tokens, so dark mode stops looking like an afterthought.",
+        "The updated Figma file is attached. Shout if anything looks off.",
+        "Emma"
+      ],
+      "minutesAgo": 22,
+      "read": false,
+      "starred": true,
+      "labels": [
+        "work"
+      ],
+      "attachments": [
+        {
+          "name": "dashboard-v3-review.fig",
+          "size": 4404019
+        }
+      ]
+    },
+    {
+      "id": "mail-2",
+      "folder": "inbox",
+      "from": {
+        "name": "Stripe",
+        "email": "receipts@stripe.example"
+      },
+      "subject": "Your payout of $12,480.00 is on its way",
+      "body": [
+        "A payout of $12,480.00 has been initiated to your bank account ending in 4242.",
+        "It should arrive within two business days. You can review every transaction in this payout from your dashboard."
+      ],
+      "minutesAgo": 95,
+      "read": false,
+      "starred": false,
+      "labels": [
+        "finance"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "mail-3",
+      "folder": "inbox",
+      "from": {
+        "name": "Liam Carter",
+        "email": "liam@vitedash.dev"
+      },
+      "subject": "Re: Sidebar flicker on Safari",
+      "body": [
+        "Found it. The rail was animating padding with a different curve from the sider itself, so the icons overshot by a frame on Safari.",
+        "The fix is in the pull request, along with a reduced motion check. Could you give it a look before Friday?",
+        "Liam"
+      ],
+      "minutesAgo": 240,
+      "read": true,
+      "starred": false,
+      "labels": [
+        "work"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "mail-4",
+      "folder": "inbox",
+      "from": {
+        "name": "GitHub",
+        "email": "noreply@github.example"
+      },
+      "subject": "[vitedash] 3 new stars and a pull request",
+      "body": [
+        "Your repository received 3 new stars today.",
+        "A new pull request was opened: \"Add French translation\". Review it when you have a moment."
+      ],
+      "minutesAgo": 420,
+      "read": true,
+      "starred": false,
+      "labels": [
+        "updates"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "mail-5",
+      "folder": "inbox",
+      "from": {
+        "name": "Ava Martinez",
+        "email": "ava@vitedash.dev"
+      },
+      "subject": "Launch post draft, can you sanity check the numbers?",
+      "body": [
+        "Hey!",
+        "Draft of the launch post is attached. I quoted the first load size and the test count from the README, but please double check them against the latest build before I schedule it.",
+        "Thanks, Ava"
+      ],
+      "minutesAgo": 1380,
+      "read": false,
+      "starred": true,
+      "labels": [
+        "work"
+      ],
+      "attachments": [
+        {
+          "name": "launch-post-draft.docx",
+          "size": 284672
+        },
+        {
+          "name": "og-card.png",
+          "size": 98304
+        }
+      ]
+    },
+    {
+      "id": "mail-6",
+      "folder": "inbox",
+      "from": {
+        "name": "Olivia Chen",
+        "email": "olivia@vitedash.dev"
+      },
+      "subject": "Lunch on Thursday?",
+      "body": [
+        "There is a new ramen place two blocks from the office. Thursday at 12:30 work for you?",
+        "Olivia"
+      ],
+      "minutesAgo": 2900,
+      "read": true,
+      "starred": false,
+      "labels": [
+        "personal"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "mail-7",
+      "folder": "inbox",
+      "from": {
+        "name": "Acme Cloud",
+        "email": "billing@acmecloud.example"
+      },
+      "subject": "Invoice INV-2207 for November",
+      "body": [
+        "Your invoice for November is ready. Amount due: $1,284.00, payable by the 15th.",
+        "The PDF is attached for your records."
+      ],
+      "minutesAgo": 5800,
+      "read": true,
+      "starred": false,
+      "labels": [
+        "finance"
+      ],
+      "attachments": [
+        {
+          "name": "INV-2207.pdf",
+          "size": 183296
+        }
+      ]
+    },
+    {
+      "id": "mail-8",
+      "folder": "inbox",
+      "from": {
+        "name": "Sophia Lee",
+        "email": "sophia@vitedash.dev"
+      },
+      "subject": "Customer feedback roundup",
+      "body": [
+        "The three most requested features this month were CSV export for invoices, a calendar sync, and saved filters on the products page.",
+        "Full notes are in the shared doc."
+      ],
+      "minutesAgo": 8700,
+      "read": true,
+      "starred": false,
+      "labels": [
+        "work",
+        "updates"
+      ],
+      "attachments": []
+    },
+    {
+      "id": "mail-9",
+      "folder": "sent",
+      "from": {
+        "name": "Me",
+        "email": "me"
+      },
+      "to": [
+        {
+          "name": "Noah Patel",
+          "email": "noah@vitedash.dev"
+        }
+      ],
+      "subject": "QA plan for the 3.0 release",
+      "body": [
+        "Hi Noah,",
+        "Attached is the test plan. Priority one is the RTL layout on Safari and the new chat page on small screens."
+      ],
+      "minutesAgo": 300,
+      "read": true,
+      "starred": false,
+      "labels": [
+        "work"
+      ],
+      "attachments": [
+        {
+          "name": "qa-plan-3.0.xlsx",
+          "size": 52224
+        }
+      ]
+    },
+    {
+      "id": "mail-10",
+      "folder": "drafts",
+      "from": {
+        "name": "Me",
+        "email": "me"
+      },
+      "to": [
+        {
+          "name": "Emma Wilson",
+          "email": "emma@vitedash.dev"
+        }
+      ],
+      "subject": "Ideas for the onboarding tour",
+      "body": [
+        "Rough thoughts so far: a three step tour, skippable, remembered per device."
+      ],
+      "minutesAgo": 600,
+      "read": true,
+      "starred": false,
+      "labels": [],
+      "attachments": []
+    },
+    {
+      "id": "mail-11",
+      "folder": "spam",
+      "from": {
+        "name": "Prize Desk",
+        "email": "winner@lucky.example"
+      },
+      "subject": "You have been selected!!!",
+      "body": [
+        "Claim your reward today by confirming your bank details."
+      ],
+      "minutesAgo": 1900,
+      "read": false,
+      "starred": false,
+      "labels": [],
+      "attachments": []
+    },
+    {
+      "id": "mail-12",
+      "folder": "archive",
+      "from": {
+        "name": "William Turner",
+        "email": "william@vitedash.dev"
+      },
+      "subject": "Postmortem: API latency spike",
+      "body": [
+        "Root cause was a missing index on the events table after last week’s migration. Fixed and backfilled."
+      ],
+      "minutesAgo": 14400,
+      "read": true,
+      "starred": false,
+      "labels": [
+        "work"
+      ],
+      "attachments": []
+    }
+  ],
+  "INCOMING_MAIL": {
+    "id": "mail-incoming",
+    "folder": "inbox",
+    "from": {
+      "name": "Noah Patel",
+      "email": "noah@vitedash.dev"
+    },
+    "subject": "QA sign off for 3.0",
+    "body": [
+      "All priority one cases pass, including RTL on Safari. Two minor visual issues logged, neither blocking.",
+      "Good to ship from my side.",
+      "Noah"
+    ],
+    "read": false,
+    "starred": false,
+    "labels": [
+      "work"
+    ],
+    "attachments": []
+  },
+  "PRODUCT_CATEGORIES": [
+    "Audio",
+    "Wearables",
+    "Computing",
+    "Home",
+    "Photography"
+  ],
+  "PRODUCTS": [
+    {
+      "id": "p-1001",
+      "name": "Studio Wireless Headphones",
+      "sku": "AUD-1001",
+      "category": "Audio",
+      "price": 249,
+      "stock": 128,
+      "rating": 4.8,
+      "status": "active"
+    },
+    {
+      "id": "p-1002",
+      "name": "Compact Bluetooth Speaker",
+      "sku": "AUD-1002",
+      "category": "Audio",
+      "price": 89,
+      "stock": 0,
+      "rating": 4.3,
+      "status": "out_of_stock"
+    },
+    {
+      "id": "p-1003",
+      "name": "Noise Cancelling Earbuds",
+      "sku": "AUD-1003",
+      "category": "Audio",
+      "price": 179,
+      "stock": 42,
+      "rating": 4.6,
+      "status": "active"
+    },
+    {
+      "id": "p-1004",
+      "name": "Fitness Tracker Band",
+      "sku": "WEA-2001",
+      "category": "Wearables",
+      "price": 129,
+      "stock": 310,
+      "rating": 4.1,
+      "status": "active"
+    },
+    {
+      "id": "p-1005",
+      "name": "Smart Watch Series 6",
+      "sku": "WEA-2002",
+      "category": "Wearables",
+      "price": 399,
+      "stock": 18,
+      "rating": 4.7,
+      "status": "low_stock"
+    },
+    {
+      "id": "p-1006",
+      "name": "Sleep Tracking Ring",
+      "sku": "WEA-2003",
+      "category": "Wearables",
+      "price": 289,
+      "stock": 64,
+      "rating": 4.4,
+      "status": "active"
+    },
+    {
+      "id": "p-1007",
+      "name": "Mechanical Keyboard 75%",
+      "sku": "CMP-3001",
+      "category": "Computing",
+      "price": 159,
+      "stock": 96,
+      "rating": 4.9,
+      "status": "active"
+    },
+    {
+      "id": "p-1008",
+      "name": "Ultrawide Monitor 34 inch",
+      "sku": "CMP-3002",
+      "category": "Computing",
+      "price": 749,
+      "stock": 12,
+      "rating": 4.5,
+      "status": "low_stock"
+    },
+    {
+      "id": "p-1009",
+      "name": "Portable SSD 2TB",
+      "sku": "CMP-3003",
+      "category": "Computing",
+      "price": 219,
+      "stock": 205,
+      "rating": 4.6,
+      "status": "active"
+    },
+    {
+      "id": "p-1010",
+      "name": "Docking Station Pro",
+      "sku": "CMP-3004",
+      "category": "Computing",
+      "price": 189,
+      "stock": 0,
+      "rating": 3.9,
+      "status": "out_of_stock"
+    },
+    {
+      "id": "p-1011",
+      "name": "Smart Thermostat",
+      "sku": "HOM-4001",
+      "category": "Home",
+      "price": 199,
+      "stock": 74,
+      "rating": 4.2,
+      "status": "active"
+    },
+    {
+      "id": "p-1012",
+      "name": "Air Quality Monitor",
+      "sku": "HOM-4002",
+      "category": "Home",
+      "price": 149,
+      "stock": 33,
+      "rating": 4,
+      "status": "active"
+    },
+    {
+      "id": "p-1013",
+      "name": "Robot Vacuum Lite",
+      "sku": "HOM-4003",
+      "category": "Home",
+      "price": 329,
+      "stock": 8,
+      "rating": 4.3,
+      "status": "low_stock"
+    },
+    {
+      "id": "p-1014",
+      "name": "Mirrorless Camera Body",
+      "sku": "PHO-5001",
+      "category": "Photography",
+      "price": 1299,
+      "stock": 21,
+      "rating": 4.9,
+      "status": "active"
+    },
+    {
+      "id": "p-1015",
+      "name": "Prime Lens 35mm",
+      "sku": "PHO-5002",
+      "category": "Photography",
+      "price": 549,
+      "stock": 45,
+      "rating": 4.8,
+      "status": "active"
+    },
+    {
+      "id": "p-1016",
+      "name": "Carbon Tripod",
+      "sku": "PHO-5003",
+      "category": "Photography",
+      "price": 279,
+      "stock": 0,
+      "rating": 4.4,
+      "status": "out_of_stock"
+    }
+  ],
+  "PROFILE_DETAILS": {
+    "bio": "Product owner who likes small pull requests, fast dashboards, and documentation that explains why.",
+    "phone": "",
+    "location": "Lahore, Pakistan",
+    "website": "",
+    "github": "",
+    "linkedin": "",
+    "x": "",
+    "joinedMonthsAgo": 34,
+    "name": "Alex Morgan",
+    "email": "alex@example.test",
+    "role": "Product owner"
+  },
+  "PROFILE_SKILLS": [
+    {
+      "name": "Product strategy",
+      "level": 92
+    },
+    {
+      "name": "React",
+      "level": 86
+    },
+    {
+      "name": "UX research",
+      "level": 74
+    },
+    {
+      "name": "Data analysis",
+      "level": 68
+    },
+    {
+      "name": "Team leadership",
+      "level": 81
+    }
+  ],
+  "PROFILE_TAGS": [
+    "React",
+    "Ant Design",
+    "Vite",
+    "Accessibility",
+    "Roadmaps",
+    "Analytics"
+  ],
+  "PROFILE_PROJECTS": [
+    {
+      "id": "p-1",
+      "name": "Dashboard 3.0",
+      "description": "Rebuild the home dashboard around sparkline KPIs and themed charts.",
+      "status": "active",
+      "progress": 72,
+      "dueInDays": 9,
+      "members": [
+        "Emma Wilson",
+        "Liam Carter",
+        "Ava Martinez"
+      ]
+    },
+    {
+      "id": "p-2",
+      "name": "Chat and Mail apps",
+      "description": "Ship the messaging suite with reactions, replies, and a reading pane.",
+      "status": "active",
+      "progress": 88,
+      "dueInDays": 3,
+      "members": [
+        "Liam Carter",
+        "Olivia Chen"
+      ]
+    },
+    {
+      "id": "p-3",
+      "name": "Right to left audit",
+      "description": "Walk every page in Arabic and fix anything that does not mirror.",
+      "status": "on_hold",
+      "progress": 35,
+      "dueInDays": 21,
+      "members": [
+        "Noah Patel"
+      ]
+    },
+    {
+      "id": "p-4",
+      "name": "Bundle diet",
+      "description": "Split every route and keep first load under 350 kB gzipped.",
+      "status": "completed",
+      "progress": 100,
+      "dueInDays": -40,
+      "members": [
+        "William Turner",
+        "Liam Carter"
+      ]
+    },
+    {
+      "id": "p-5",
+      "name": "Role based access",
+      "description": "Route guards, a permission matrix, and a role aware sidebar.",
+      "status": "completed",
+      "progress": 100,
+      "dueInDays": -95,
+      "members": [
+        "Olivia Chen",
+        "Sophia Lee",
+        "Emma Wilson"
+      ]
+    },
+    {
+      "id": "p-6",
+      "name": "Onboarding tour",
+      "description": "A short, skippable product tour for first time visitors.",
+      "status": "active",
+      "progress": 18,
+      "dueInDays": 30,
+      "members": [
+        "Emma Wilson",
+        "Ava Martinez"
+      ]
+    }
+  ],
+  "PROFILE_CONNECTIONS": [
+    {
+      "name": "Emma Wilson",
+      "role": "Product Designer",
+      "mutual": 12,
+      "following": true
+    },
+    {
+      "name": "Liam Carter",
+      "role": "Frontend Engineer",
+      "mutual": 8,
+      "following": true
+    },
+    {
+      "name": "Olivia Chen",
+      "role": "Backend Engineer",
+      "mutual": 5,
+      "following": false
+    },
+    {
+      "name": "Ava Martinez",
+      "role": "Marketing Lead",
+      "mutual": 9,
+      "following": true
+    },
+    {
+      "name": "Noah Patel",
+      "role": "QA Engineer",
+      "mutual": 3,
+      "following": false
+    },
+    {
+      "name": "Sophia Lee",
+      "role": "Customer Success",
+      "mutual": 6,
+      "following": false
+    }
+  ],
+  "PROFILE_ACTIVITY": [
+    {
+      "id": "pa-1",
+      "color": "green",
+      "text": "Completed the Bundle diet project",
+      "minutesAgo": 180
+    },
+    {
+      "id": "pa-2",
+      "color": "blue",
+      "text": "Commented on Dashboard 3.0: \"Ship the sparklines.\"",
+      "minutesAgo": 1440
+    },
+    {
+      "id": "pa-3",
+      "color": "blue",
+      "text": "Invited Sophia Lee to Role based access",
+      "minutesAgo": 4320
+    },
+    {
+      "id": "pa-4",
+      "color": "gray",
+      "text": "Updated the Q4 roadmap",
+      "minutesAgo": 10080
+    },
+    {
+      "id": "pa-5",
+      "color": "red",
+      "text": "Closed 14 stale issues",
+      "minutesAgo": 20160
+    }
+  ],
+  "PROFILE_BADGES": [
+    {
+      "key": "streak",
+      "title": "30 day streak",
+      "description": "Active every day for a month"
+    },
+    {
+      "key": "shipper",
+      "title": "Shipper",
+      "description": "Closed 10 projects"
+    },
+    {
+      "key": "mentor",
+      "title": "Mentor",
+      "description": "Reviewed 100 pull requests"
+    }
+  ],
+  "NOTIFICATIONS": [
+    {
+      "id": "n-1",
+      "type": "order",
+      "title": "New order received",
+      "body": "Order ORD-1043 for $1,280.00 is waiting for approval.",
+      "minutesAgo": 2,
+      "read": false
+    },
+    {
+      "id": "n-2",
+      "type": "alert",
+      "title": "Server CPU above 80%",
+      "body": "api-eu-1 has been over threshold for 12 minutes.",
+      "minutesAgo": 48,
+      "read": false
+    },
+    {
+      "id": "n-3",
+      "type": "report",
+      "title": "Weekly report is ready",
+      "body": "Your revenue summary for last week has finished generating.",
+      "minutesAgo": 180,
+      "read": false
+    },
+    {
+      "id": "n-4",
+      "type": "member",
+      "title": "Emma Wilson joined the workspace",
+      "body": "Invited by you, assigned the editor role.",
+      "minutesAgo": 420,
+      "read": true
+    },
+    {
+      "id": "n-5",
+      "type": "billing",
+      "title": "Invoice INV-2201 was paid",
+      "body": "Payment of $4,900.00 cleared successfully.",
+      "minutesAgo": 1500,
+      "read": true
+    },
+    {
+      "id": "n-6",
+      "type": "alert",
+      "title": "Two failed sign in attempts",
+      "body": "From an unrecognised device in Berlin, Germany.",
+      "minutesAgo": 2880,
+      "read": true
+    }
+  ],
+  "ACTIVITY_LOG": [
+    {
+      "id": "a-1",
+      "actor": "Sheharyar Butt",
+      "action": "updated",
+      "target": "Billing settings",
+      "detail": "Changed the invoice contact email",
+      "ip": "203.0.113.24",
+      "device": "Chrome on Windows",
+      "minutesAgo": 12,
+      "severity": "info"
+    },
+    {
+      "id": "a-2",
+      "actor": "Emma Wilson",
+      "action": "created",
+      "target": "Project: Q3 Redesign",
+      "detail": "Added 4 team members",
+      "ip": "198.51.100.7",
+      "device": "Safari on macOS",
+      "minutesAgo": 75,
+      "severity": "success"
+    },
+    {
+      "id": "a-3",
+      "actor": "System",
+      "action": "blocked",
+      "target": "Sign in attempt",
+      "detail": "Two failed attempts from an unrecognised device",
+      "ip": "192.0.2.51",
+      "device": "Unknown",
+      "minutesAgo": 190,
+      "severity": "warning"
+    },
+    {
+      "id": "a-4",
+      "actor": "Liam Carter",
+      "action": "exported",
+      "target": "Users report",
+      "detail": "CSV export, 1,284 rows",
+      "ip": "203.0.113.88",
+      "device": "Firefox on Ubuntu",
+      "minutesAgo": 340,
+      "severity": "info"
+    },
+    {
+      "id": "a-5",
+      "actor": "Olivia Chen",
+      "action": "deleted",
+      "target": "API key: staging-reader",
+      "detail": "Key was unused for 90 days",
+      "ip": "198.51.100.19",
+      "device": "Chrome on macOS",
+      "minutesAgo": 610,
+      "severity": "error"
+    },
+    {
+      "id": "a-6",
+      "actor": "Sheharyar Butt",
+      "action": "invited",
+      "target": "noah@example.com",
+      "detail": "Assigned the viewer role",
+      "ip": "203.0.113.24",
+      "device": "Chrome on Windows",
+      "minutesAgo": 1440,
+      "severity": "success"
+    },
+    {
+      "id": "a-7",
+      "actor": "System",
+      "action": "completed",
+      "target": "Nightly backup",
+      "detail": "Snapshot stored in eu-west-1",
+      "ip": "internal",
+      "device": "Scheduler",
+      "minutesAgo": 1620,
+      "severity": "info"
+    }
+  ],
+  "PERMISSION_MATRIX": [
+    {
+      "id": "perm-1",
+      "group": "Dashboards",
+      "name": "View dashboards",
+      "admin": true,
+      "editor": true,
+      "viewer": true
+    },
+    {
+      "id": "perm-2",
+      "group": "Dashboards",
+      "name": "Export reports",
+      "admin": true,
+      "editor": true,
+      "viewer": false
+    },
+    {
+      "id": "perm-3",
+      "group": "Content",
+      "name": "Create and edit content",
+      "admin": true,
+      "editor": true,
+      "viewer": false
+    },
+    {
+      "id": "perm-4",
+      "group": "Content",
+      "name": "Publish content",
+      "admin": true,
+      "editor": true,
+      "viewer": false
+    },
+    {
+      "id": "perm-5",
+      "group": "Content",
+      "name": "Delete content",
+      "admin": true,
+      "editor": false,
+      "viewer": false
+    },
+    {
+      "id": "perm-6",
+      "group": "People",
+      "name": "Invite members",
+      "admin": true,
+      "editor": false,
+      "viewer": false
+    },
+    {
+      "id": "perm-7",
+      "group": "People",
+      "name": "Change roles",
+      "admin": true,
+      "editor": false,
+      "viewer": false
+    },
+    {
+      "id": "perm-8",
+      "group": "Billing",
+      "name": "View invoices",
+      "admin": true,
+      "editor": true,
+      "viewer": false
+    },
+    {
+      "id": "perm-9",
+      "group": "Billing",
+      "name": "Update payment method",
+      "admin": true,
+      "editor": false,
+      "viewer": false
+    },
+    {
+      "id": "perm-10",
+      "group": "Security",
+      "name": "View the activity log",
+      "admin": true,
+      "editor": true,
+      "viewer": false
+    },
+    {
+      "id": "perm-11",
+      "group": "Security",
+      "name": "Manage API keys",
+      "admin": true,
+      "editor": false,
+      "viewer": false
+    }
+  ],
+  "ROLE_SUMMARY": [
+    {
+      "key": "admin",
+      "name": "Administrator",
+      "description": "Full access, including people, billing, and security.",
+      "members": 3,
+      "color": "red"
+    },
+    {
+      "key": "editor",
+      "name": "Editor",
+      "description": "Creates and publishes content, reads reports and invoices.",
+      "members": 12,
+      "color": "blue"
+    },
+    {
+      "key": "viewer",
+      "name": "Viewer",
+      "description": "Read only access to dashboards.",
+      "members": 41,
+      "color": "default"
+    }
+  ],
+  "PERIODS": [
+    {
+      "range": "7d",
+      "rangeLabel": "Last 7 days",
+      "kpis": {
+        "revenue": {
+          "value": 58336,
+          "trend": 12.4,
+          "series": [
+            6475,
+            7691,
+            7804,
+            7608,
+            9788,
+            9159,
+            9811
+          ]
+        },
+        "orders": {
+          "value": 464,
+          "trend": 8.1,
+          "series": [
+            56,
+            59,
+            67,
+            73,
+            70,
+            68,
+            71
+          ]
+        },
+        "customers": {
+          "value": 182,
+          "trend": 5.6,
+          "series": [
+            19,
+            25,
+            27,
+            28,
+            28,
+            25,
+            30
+          ]
+        },
+        "conversion": {
+          "value": 3.342857142857143,
+          "trend": -0.4,
+          "series": [
+            30,
+            32,
+            34,
+            34,
+            34,
+            35,
+            35
+          ]
+        }
+      },
+      "revenueSeries": [
+        {
+          "label": "Tue",
+          "revenue": 6475,
+          "expenses": 3755,
+          "profit": 2720
+        },
+        {
+          "label": "Wed",
+          "revenue": 7691,
+          "expenses": 4999,
+          "profit": 2692
+        },
+        {
+          "label": "Thu",
+          "revenue": 7804,
+          "expenses": 4838,
+          "profit": 2966
+        },
+        {
+          "label": "Fri",
+          "revenue": 7608,
+          "expenses": 4489,
+          "profit": 3119
+        },
+        {
+          "label": "Sat",
+          "revenue": 9788,
+          "expenses": 6460,
+          "profit": 3328
+        },
+        {
+          "label": "Sun",
+          "revenue": 9159,
+          "expenses": 5770,
+          "profit": 3389
+        },
+        {
+          "label": "Mon",
+          "revenue": 9811,
+          "expenses": 5887,
+          "profit": 3924
+        }
+      ]
+    },
+    {
+      "range": "30d",
+      "rangeLabel": "Last 30 days",
+      "kpis": {
+        "revenue": {
+          "value": 235408,
+          "trend": 18.2,
+          "series": [
+            6038,
+            6884,
+            6720,
+            6318,
+            7854,
+            7114,
+            7389,
+            7373,
+            7457,
+            7171,
+            7122,
+            8151,
+            7112,
+            7654,
+            8141,
+            8699,
+            7880,
+            7344,
+            7687,
+            8838,
+            8617,
+            8615,
+            8529,
+            8078,
+            8308,
+            9455,
+            7795,
+            8269,
+            9203,
+            9593
+          ]
+        },
+        "orders": {
+          "value": 1899,
+          "trend": 11.7,
+          "series": [
+            51,
+            52,
+            57,
+            60,
+            56,
+            53,
+            55,
+            63,
+            64,
+            62,
+            68,
+            70,
+            58,
+            69,
+            60,
+            60,
+            65,
+            61,
+            72,
+            68,
+            69,
+            73,
+            69,
+            67,
+            69,
+            63,
+            64,
+            63,
+            73,
+            65
+          ]
+        },
+        "customers": {
+          "value": 655,
+          "trend": 9.3,
+          "series": [
+            17,
+            21,
+            22,
+            22,
+            21,
+            18,
+            21,
+            18,
+            19,
+            21,
+            19,
+            20,
+            23,
+            20,
+            24,
+            22,
+            24,
+            21,
+            21,
+            23,
+            23,
+            23,
+            25,
+            23,
+            23,
+            24,
+            24,
+            22,
+            24,
+            27
+          ]
+        },
+        "conversion": {
+          "value": 3.2833333333333337,
+          "trend": 0.6,
+          "series": [
+            30,
+            32,
+            34,
+            33,
+            34,
+            34,
+            34,
+            34,
+            34,
+            32,
+            33,
+            32,
+            31,
+            32,
+            31,
+            34,
+            33,
+            32,
+            34,
+            34,
+            31,
+            32,
+            32,
+            32,
+            34,
+            34,
+            34,
+            34,
+            31,
+            34
+          ]
+        }
+      },
+      "revenueSeries": [
+        {
+          "label": "Nov 22",
+          "revenue": 6038,
+          "expenses": 3502,
+          "profit": 2536
+        },
+        {
+          "label": "Nov 23",
+          "revenue": 6884,
+          "expenses": 4475,
+          "profit": 2409
+        },
+        {
+          "label": "Nov 24",
+          "revenue": 6720,
+          "expenses": 4166,
+          "profit": 2554
+        },
+        {
+          "label": "Nov 25",
+          "revenue": 6318,
+          "expenses": 3728,
+          "profit": 2590
+        },
+        {
+          "label": "Nov 26",
+          "revenue": 7854,
+          "expenses": 5184,
+          "profit": 2670
+        },
+        {
+          "label": "Nov 27",
+          "revenue": 7114,
+          "expenses": 4482,
+          "profit": 2632
+        },
+        {
+          "label": "Nov 28",
+          "revenue": 7389,
+          "expenses": 4433,
+          "profit": 2956
+        },
+        {
+          "label": "Nov 29",
+          "revenue": 7373,
+          "expenses": 4940,
+          "profit": 2433
+        },
+        {
+          "label": "Nov 30",
+          "revenue": 7457,
+          "expenses": 4772,
+          "profit": 2685
+        },
+        {
+          "label": "Dec 1",
+          "revenue": 7171,
+          "expenses": 4374,
+          "profit": 2797
+        },
+        {
+          "label": "Dec 2",
+          "revenue": 7122,
+          "expenses": 4131,
+          "profit": 2991
+        },
+        {
+          "label": "Dec 3",
+          "revenue": 8151,
+          "expenses": 5298,
+          "profit": 2853
+        },
+        {
+          "label": "Dec 4",
+          "revenue": 7112,
+          "expenses": 4409,
+          "profit": 2703
+        },
+        {
+          "label": "Dec 5",
+          "revenue": 7654,
+          "expenses": 4516,
+          "profit": 3138
+        },
+        {
+          "label": "Dec 6",
+          "revenue": 8141,
+          "expenses": 5373,
+          "profit": 2768
+        },
+        {
+          "label": "Dec 7",
+          "revenue": 8699,
+          "expenses": 5480,
+          "profit": 3219
+        },
+        {
+          "label": "Dec 8",
+          "revenue": 7880,
+          "expenses": 4728,
+          "profit": 3152
+        },
+        {
+          "label": "Dec 9",
+          "revenue": 7344,
+          "expenses": 4920,
+          "profit": 2424
+        },
+        {
+          "label": "Dec 10",
+          "revenue": 7687,
+          "expenses": 4920,
+          "profit": 2767
+        },
+        {
+          "label": "Dec 11",
+          "revenue": 8838,
+          "expenses": 5391,
+          "profit": 3447
+        },
+        {
+          "label": "Dec 12",
+          "revenue": 8617,
+          "expenses": 4998,
+          "profit": 3619
+        },
+        {
+          "label": "Dec 13",
+          "revenue": 8615,
+          "expenses": 5600,
+          "profit": 3015
+        },
+        {
+          "label": "Dec 14",
+          "revenue": 8529,
+          "expenses": 5288,
+          "profit": 3241
+        },
+        {
+          "label": "Dec 15",
+          "revenue": 8078,
+          "expenses": 4766,
+          "profit": 3312
+        },
+        {
+          "label": "Dec 16",
+          "revenue": 8308,
+          "expenses": 5483,
+          "profit": 2825
+        },
+        {
+          "label": "Dec 17",
+          "revenue": 9455,
+          "expenses": 5957,
+          "profit": 3498
+        },
+        {
+          "label": "Dec 18",
+          "revenue": 7795,
+          "expenses": 4677,
+          "profit": 3118
+        },
+        {
+          "label": "Dec 19",
+          "revenue": 8269,
+          "expenses": 5540,
+          "profit": 2729
+        },
+        {
+          "label": "Dec 20",
+          "revenue": 9203,
+          "expenses": 5890,
+          "profit": 3313
+        },
+        {
+          "label": "Dec 21",
+          "revenue": 9593,
+          "expenses": 5852,
+          "profit": 3741
+        }
+      ]
+    },
+    {
+      "range": "12m",
+      "rangeLabel": "Last 12 months",
+      "kpis": {
+        "revenue": {
+          "value": 2281420,
+          "trend": 34.5,
+          "series": [
+            147004,
+            170593,
+            169404,
+            161891,
+            204449,
+            188037,
+            198186,
+            200569,
+            205662,
+            200412,
+            201612,
+            233601
+          ]
+        },
+        "orders": {
+          "value": 18694,
+          "trend": 27.9,
+          "series": [
+            1243,
+            1279,
+            1437,
+            1531,
+            1449,
+            1392,
+            1438,
+            1683,
+            1719,
+            1698,
+            1868,
+            1957
+          ]
+        },
+        "customers": {
+          "value": 6547,
+          "trend": 21.4,
+          "series": [
+            420,
+            538,
+            564,
+            580,
+            561,
+            491,
+            592,
+            517,
+            531,
+            610,
+            563,
+            580
+          ]
+        },
+        "conversion": {
+          "value": 3.3166666666666664,
+          "trend": 1.2,
+          "series": [
+            30,
+            32,
+            34,
+            34,
+            34,
+            34,
+            34,
+            34,
+            34,
+            32,
+            34,
+            32
+          ]
+        }
+      },
+      "revenueSeries": [
+        {
+          "label": "Jan",
+          "revenue": 147004,
+          "expenses": 85262,
+          "profit": 61742
+        },
+        {
+          "label": "Feb",
+          "revenue": 170593,
+          "expenses": 110885,
+          "profit": 59708
+        },
+        {
+          "label": "Mar",
+          "revenue": 169404,
+          "expenses": 105030,
+          "profit": 64374
+        },
+        {
+          "label": "Apr",
+          "revenue": 161891,
+          "expenses": 95516,
+          "profit": 66375
+        },
+        {
+          "label": "May",
+          "revenue": 204449,
+          "expenses": 134936,
+          "profit": 69513
+        },
+        {
+          "label": "Jun",
+          "revenue": 188037,
+          "expenses": 118463,
+          "profit": 69574
+        },
+        {
+          "label": "Jul",
+          "revenue": 198186,
+          "expenses": 118912,
+          "profit": 79274
+        },
+        {
+          "label": "Aug",
+          "revenue": 200569,
+          "expenses": 134381,
+          "profit": 66188
+        },
+        {
+          "label": "Sep",
+          "revenue": 205662,
+          "expenses": 131624,
+          "profit": 74038
+        },
+        {
+          "label": "Oct",
+          "revenue": 200412,
+          "expenses": 122251,
+          "profit": 78161
+        },
+        {
+          "label": "Nov",
+          "revenue": 201612,
+          "expenses": 116935,
+          "profit": 84677
+        },
+        {
+          "label": "Dec",
+          "revenue": 233601,
+          "expenses": 151841,
+          "profit": 81760
+        }
+      ]
+    }
+  ],
+  "USERS": [
+    {
+      "key": "1",
+      "name": "Emma Wilson",
+      "email": "emma@example.com",
+      "role": "Admin",
+      "status": "active",
+      "joined": "2025-01-12"
+    },
+    {
+      "key": "2",
+      "name": "Liam Carter",
+      "email": "liam@example.com",
+      "role": "Editor",
+      "status": "active",
+      "joined": "2025-03-04"
+    },
+    {
+      "key": "3",
+      "name": "Olivia Chen",
+      "email": "olivia@example.com",
+      "role": "Viewer",
+      "status": "invited",
+      "joined": "2025-05-19"
+    },
+    {
+      "key": "4",
+      "name": "Noah Patel",
+      "email": "noah@example.com",
+      "role": "Editor",
+      "status": "active",
+      "joined": "2025-06-30"
+    },
+    {
+      "key": "5",
+      "name": "Ava Martinez",
+      "email": "ava@example.com",
+      "role": "Viewer",
+      "status": "suspended",
+      "joined": "2025-09-08"
+    },
+    {
+      "key": "6",
+      "name": "William Turner",
+      "email": "william@example.com",
+      "role": "Admin",
+      "status": "active",
+      "joined": "2025-11-21"
+    }
+  ],
+  "INVOICES": [
+    {
+      "key": "INV-1001",
+      "client": "Acme Corp",
+      "issued": "2026-06-01",
+      "due": "2026-06-15",
+      "amount": 4200,
+      "status": "paid"
+    },
+    {
+      "key": "INV-1002",
+      "client": "Globex Inc",
+      "issued": "2026-06-04",
+      "due": "2026-06-18",
+      "amount": 1850,
+      "status": "pending"
+    },
+    {
+      "key": "INV-1003",
+      "client": "Initech",
+      "issued": "2026-06-08",
+      "due": "2026-06-22",
+      "amount": 3120,
+      "status": "overdue"
+    },
+    {
+      "key": "INV-1004",
+      "client": "Umbrella LLC",
+      "issued": "2026-06-12",
+      "due": "2026-06-26",
+      "amount": 960,
+      "status": "paid"
+    },
+    {
+      "key": "INV-1005",
+      "client": "Hooli",
+      "issued": "2026-06-20",
+      "due": "2026-07-04",
+      "amount": 5400,
+      "status": "pending"
+    }
+  ],
+  "TABLE_PROJECTS": [
+    {
+      "key": "1",
+      "name": "Website Redesign",
+      "description": "Marketing site revamp",
+      "owner": {
+        "name": "Emma Wilson",
+        "color": "#1677ff"
+      },
+      "team": [
+        {
+          "name": "Emma Wilson",
+          "color": "#1677ff"
+        },
+        {
+          "name": "Liam Carter",
+          "color": "#52c41a"
+        },
+        {
+          "name": "Olivia Chen",
+          "color": "#faad14"
+        }
+      ],
+      "priority": "High",
+      "status": "on-track",
+      "progress": 78,
+      "trend": 12,
+      "rating": 5,
+      "budgetSpent": 8200,
+      "budgetTotal": 12400
+    },
+    {
+      "key": "2",
+      "name": "Mobile App Launch",
+      "description": "iOS and Android release",
+      "owner": {
+        "name": "Liam Carter",
+        "color": "#52c41a"
+      },
+      "team": [
+        {
+          "name": "Liam Carter",
+          "color": "#52c41a"
+        },
+        {
+          "name": "Noah Patel",
+          "color": "#eb2f96"
+        }
+      ],
+      "priority": "High",
+      "status": "at-risk",
+      "progress": 45,
+      "trend": -6,
+      "rating": 3,
+      "budgetSpent": 21400,
+      "budgetTotal": 28900
+    },
+    {
+      "key": "3",
+      "name": "Internal Tooling",
+      "description": "Admin dashboard for support team",
+      "owner": {
+        "name": "Olivia Chen",
+        "color": "#faad14"
+      },
+      "team": [
+        {
+          "name": "Olivia Chen",
+          "color": "#faad14"
+        }
+      ],
+      "priority": "Medium",
+      "status": "on-track",
+      "progress": 62,
+      "trend": 4,
+      "rating": 4,
+      "budgetSpent": 3400,
+      "budgetTotal": 6200
+    },
+    {
+      "key": "4",
+      "name": "Marketing Campaign",
+      "description": "Q3 multi-channel campaign",
+      "owner": {
+        "name": "Noah Patel",
+        "color": "#eb2f96"
+      },
+      "team": [
+        {
+          "name": "Noah Patel",
+          "color": "#eb2f96"
+        },
+        {
+          "name": "Ava Martinez",
+          "color": "#722ed1"
+        },
+        {
+          "name": "Emma Wilson",
+          "color": "#1677ff"
+        }
+      ],
+      "priority": "Low",
+      "status": "on-track",
+      "progress": 90,
+      "trend": 8,
+      "rating": 5,
+      "budgetSpent": 4300,
+      "budgetTotal": 4800
+    },
+    {
+      "key": "5",
+      "name": "API Migration",
+      "description": "Move legacy endpoints to v2",
+      "owner": {
+        "name": "Ava Martinez",
+        "color": "#722ed1"
+      },
+      "team": [
+        {
+          "name": "Ava Martinez",
+          "color": "#722ed1"
+        },
+        {
+          "name": "William Turner",
+          "color": "#13c2c2"
+        }
+      ],
+      "priority": "Medium",
+      "status": "delayed",
+      "progress": 33,
+      "trend": -11,
+      "rating": 2,
+      "budgetSpent": 9800,
+      "budgetTotal": 15000
+    },
+    {
+      "key": "6",
+      "name": "Customer Portal",
+      "description": "Self-service billing and support",
+      "owner": {
+        "name": "William Turner",
+        "color": "#13c2c2"
+      },
+      "team": [
+        {
+          "name": "William Turner",
+          "color": "#13c2c2"
+        },
+        {
+          "name": "Olivia Chen",
+          "color": "#faad14"
+        }
+      ],
+      "priority": "High",
+      "status": "at-risk",
+      "progress": 21,
+      "trend": -3,
+      "rating": 3,
+      "budgetSpent": 6100,
+      "budgetTotal": 19500
+    },
+    {
+      "key": "7",
+      "name": "Design System",
+      "description": "Shared component library v2",
+      "owner": {
+        "name": "Emma Wilson",
+        "color": "#1677ff"
+      },
+      "team": [
+        {
+          "name": "Emma Wilson",
+          "color": "#1677ff"
+        },
+        {
+          "name": "Liam Carter",
+          "color": "#52c41a"
+        }
+      ],
+      "priority": "Low",
+      "status": "on-track",
+      "progress": 100,
+      "trend": 2,
+      "rating": 5,
+      "budgetSpent": 9300,
+      "budgetTotal": 9300
+    }
+  ],
+  "CALENDAR": [
+    {
+      "offset": 0,
+      "time": "09:30",
+      "title": "Daily standup",
+      "type": "meeting"
+    },
+    {
+      "offset": 0,
+      "time": "15:00",
+      "title": "Design review",
+      "type": "meeting"
+    },
+    {
+      "offset": 1,
+      "time": "11:00",
+      "title": "Client renewal call",
+      "type": "meeting"
+    },
+    {
+      "offset": 2,
+      "time": "17:00",
+      "title": "Q4 report due",
+      "type": "deadline"
+    },
+    {
+      "offset": 4,
+      "time": "10:00",
+      "title": "Sprint demo",
+      "type": "meeting"
+    },
+    {
+      "offset": 6,
+      "time": "09:00",
+      "title": "Product launch",
+      "type": "launch"
+    },
+    {
+      "offset": 9,
+      "time": "13:00",
+      "title": "Dentist",
+      "type": "personal"
+    },
+    {
+      "offset": 12,
+      "time": "23:00",
+      "title": "Server maintenance window",
+      "type": "deadline"
+    },
+    {
+      "offset": -2,
+      "time": "14:00",
+      "title": "Hiring panel",
+      "type": "meeting"
+    },
+    {
+      "offset": -5,
+      "time": "10:30",
+      "title": "Roadmap workshop",
+      "type": "meeting"
+    }
+  ],
+  "FAQ": [
+    {
+      "key": "1",
+      "category": "customization",
+      "label": "How do I change the theme from light to dark?",
+      "children": "Use the switch in the header, or go to Settings > Appearance. The whole app re-themes instantly through Ant Design's ConfigProvider, no page reload needed."
+    },
+    {
+      "key": "2",
+      "category": "getting-started",
+      "label": "Can I add my own pages to the sidebar?",
+      "children": "Yes. Create a component under src/pages, add a route in src/App.jsx, then add a menu entry in src/layout/LayoutMenu.jsx."
+    },
+    {
+      "key": "3",
+      "category": "billing",
+      "label": "How is authentication handled?",
+      "children": "The template ships with a demo sign-in flow using localStorage. Dashboard routes are open by default for easy previewing; flip REQUIRE_AUTH in ProtectedRoute.jsx to gate them."
+    },
+    {
+      "key": "4",
+      "category": "customization",
+      "label": "Does this template use any charting library?",
+      "children": "No. Every visual, including gauges and mini bar charts, is built from core Ant Design components like Progress and Statistic to keep the dependency list minimal."
+    },
+    {
+      "key": "5",
+      "category": "getting-started",
+      "label": "Is the layout responsive?",
+      "children": "Yes, the sidebar collapses into a drawer on mobile, and all dashboard grids reflow using Ant Design's breakpoint system."
+    },
+    {
+      "key": "6",
+      "category": "billing",
+      "label": "Can I change or cancel my plan later?",
+      "children": "The Pricing page includes a plan comparison and selection flow you can wire up to your own billing provider whenever you are ready."
+    },
+    {
+      "key": "7",
+      "category": "troubleshooting",
+      "label": "Lint is failing after I added a new page, what should I check?",
+      "children": "Run npm run lint locally. The most common causes are unused imports, missing key props in lists, and unescaped apostrophes inside JSX text."
+    },
+    {
+      "key": "8",
+      "category": "troubleshooting",
+      "label": "The dev server will not start, what now?",
+      "children": "Confirm you are on Node 18+, delete node_modules and reinstall, and check that no other process is already using port 5173."
+    }
+  ],
+  "EXTRA_PEOPLE": [
+    {
+      "id": "me",
+      "name": "Alex Morgan"
+    },
+    {
+      "id": "james",
+      "name": "James Park"
+    },
+    {
+      "id": "grace",
+      "name": "Grace Kim"
+    },
+    {
+      "id": "diego",
+      "name": "Diego Reyes"
+    },
+    {
+      "id": "ines",
+      "name": "Inés Vidal"
+    }
+  ],
+  "PROFILE_WEEKS": [
+    [
+      0,
+      3,
+      6,
+      3,
+      6,
+      5,
+      3
+    ],
+    [
+      0,
+      6,
+      2,
+      4,
+      6,
+      4,
+      3
+    ],
+    [
+      2,
+      7,
+      3,
+      3,
+      3,
+      3,
+      2
+    ],
+    [
+      3,
+      0,
+      5,
+      4,
+      7,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      3,
+      4,
+      5,
+      6,
+      1
+    ],
+    [
+      2,
+      6,
+      6,
+      7,
+      5,
+      4,
+      2
+    ],
+    [
+      0,
+      8,
+      3,
+      3,
+      3,
+      0,
+      1
+    ],
+    [
+      1,
+      6,
+      8,
+      8,
+      8,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      5,
+      4,
+      1
+    ],
+    [
+      0,
+      3,
+      2,
+      6,
+      2,
+      3,
+      2
+    ],
+    [
+      2,
+      4,
+      3,
+      8,
+      7,
+      0,
+      0
+    ],
+    [
+      1,
+      10,
+      0,
+      10,
+      10,
+      6,
+      0
+    ],
+    [
+      3,
+      4,
+      10,
+      5,
+      9,
+      8,
+      0
+    ],
+    [
+      0,
+      11,
+      8,
+      10,
+      8,
+      7,
+      3
+    ],
+    [
+      2,
+      6,
+      8,
+      7,
+      9,
+      9,
+      0
+    ],
+    [
+      0,
+      4,
+      5,
+      8,
+      3,
+      9,
+      3
+    ],
+    [
+      3,
+      0,
+      7,
+      10,
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      12,
+      4,
+      9,
+      7,
+      2
+    ],
+    [
+      3,
+      7,
+      0,
+      11,
+      4,
+      8,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      9,
+      8,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      12,
+      10,
+      0
+    ],
+    [
+      3,
+      9,
+      6,
+      8,
+      8,
+      9,
+      3
+    ],
+    [
+      3,
+      7,
+      12,
+      6,
+      0,
+      11,
+      3
+    ],
+    [
+      3,
+      6,
+      4,
+      12,
+      11,
+      8,
+      2
+    ],
+    [
+      2,
+      8,
+      5,
+      6,
+      12,
+      11,
+      1
+    ],
+    [
+      0,
+      3,
+      8,
+      0,
+      13,
+      6,
+      3
+    ]
+  ],
+  "PROFILE_STATS": [
+    {
+      "tasks": 128,
+      "followers": 342
+    }
+  ],
+  "ANALYTICS_TRAFFICSOURCES": [
+    {
+      "label": "Organic Search",
+      "value": 42,
+      "color": "#1677ff"
+    },
+    {
+      "label": "Direct",
+      "value": 26,
+      "color": "#52c41a"
+    },
+    {
+      "label": "Social Media",
+      "value": 18,
+      "color": "#faad14"
+    },
+    {
+      "label": "Referral",
+      "value": 14,
+      "color": "#eb2f96"
+    }
+  ],
+  "ANALYTICS_WEEKLYVISITORS": [
+    {
+      "day": "Mon",
+      "value": 62
+    },
+    {
+      "day": "Tue",
+      "value": 74
+    },
+    {
+      "day": "Wed",
+      "value": 58
+    },
+    {
+      "day": "Thu",
+      "value": 88
+    },
+    {
+      "day": "Fri",
+      "value": 95
+    },
+    {
+      "day": "Sat",
+      "value": 47
+    },
+    {
+      "day": "Sun",
+      "value": 40
+    }
+  ],
+  "ANALYTICS_DEVICEBREAKDOWN": [
+    {
+      "label": "Desktop",
+      "value": 58,
+      "color": "#1677ff"
+    },
+    {
+      "label": "Mobile",
+      "value": 34,
+      "color": "#52c41a"
+    },
+    {
+      "label": "Tablet",
+      "value": 8,
+      "color": "#faad14"
+    }
+  ],
+  "ANALYTICS_FUNNELSTAGES": [
+    {
+      "label": "Visitors",
+      "value": 12400,
+      "percent": 100
+    },
+    {
+      "label": "Product Views",
+      "value": 8200,
+      "percent": 66
+    },
+    {
+      "label": "Added to Cart",
+      "value": 3100,
+      "percent": 25
+    },
+    {
+      "label": "Checkout Started",
+      "value": 1850,
+      "percent": 15
+    },
+    {
+      "label": "Purchased",
+      "value": 980,
+      "percent": 8
+    }
+  ],
+  "ANALYTICS_TOPPAGES": [
+    {
+      "key": "1",
+      "page": "/dashboard/home",
+      "views": 18420,
+      "avgTime": "3m 42s",
+      "bounce": 28,
+      "trend": 12
+    },
+    {
+      "key": "2",
+      "page": "/pricing",
+      "views": 12980,
+      "avgTime": "2m 05s",
+      "bounce": 41,
+      "trend": -6
+    },
+    {
+      "key": "3",
+      "page": "/dashboard/analytics",
+      "views": 9410,
+      "avgTime": "4m 18s",
+      "bounce": 22,
+      "trend": 9
+    },
+    {
+      "key": "4",
+      "page": "/signup",
+      "views": 7635,
+      "avgTime": "1m 32s",
+      "bounce": 55,
+      "trend": -3
+    },
+    {
+      "key": "5",
+      "page": "/dashboard/users",
+      "views": 5220,
+      "avgTime": "3m 05s",
+      "bounce": 30,
+      "trend": 4
+    }
+  ],
+  "ANALYTICS_METRICS": [
+    {
+      "views": 128430,
+      "bounce": 34.6,
+      "session": "4m 12s",
+      "conversion": 3.8
+    }
+  ],
+  "PRICING_PLANS": [
+    {
+      "name": "Starter",
+      "monthly": 9,
+      "yearly": 90,
+      "description": "For individuals trying things out.",
+      "features": [
+        {
+          "label": "1 workspace"
+        },
+        {
+          "label": "5 dashboard pages"
+        },
+        {
+          "label": "Community support"
+        },
+        {
+          "label": "Basic analytics",
+          "tooltip": "Page views, sessions, and top pages only."
+        }
+      ],
+      "highlighted": false
+    },
+    {
+      "name": "Pro",
+      "monthly": 29,
+      "yearly": 290,
+      "description": "For growing teams that need more.",
+      "features": [
+        {
+          "label": "Unlimited workspaces"
+        },
+        {
+          "label": "All dashboard pages"
+        },
+        {
+          "label": "Priority support",
+          "tooltip": "Email support with a same-day response target."
+        },
+        {
+          "label": "Advanced analytics"
+        },
+        {
+          "label": "Custom theming"
+        }
+      ],
+      "highlighted": true
+    },
+    {
+      "name": "Enterprise",
+      "monthly": 79,
+      "yearly": 790,
+      "description": "For organizations at scale.",
+      "features": [
+        {
+          "label": "Everything in Pro"
+        },
+        {
+          "label": "SSO & audit logs",
+          "tooltip": "SAML/OIDC single sign-on plus exportable audit trails."
+        },
+        {
+          "label": "Dedicated support"
+        },
+        {
+          "label": "Custom integrations"
+        },
+        {
+          "label": "SLA guarantee"
+        }
+      ],
+      "highlighted": false
+    }
+  ],
+  "PRICING_COMPARISON": [
+    {
+      "key": "workspaces",
+      "feature": "Workspaces",
+      "starter": "1",
+      "pro": "Unlimited",
+      "enterprise": "Unlimited"
+    },
+    {
+      "key": "pages",
+      "feature": "Dashboard pages",
+      "starter": "5",
+      "pro": "All",
+      "enterprise": "All"
+    },
+    {
+      "key": "support",
+      "feature": "Support",
+      "starter": "Community",
+      "pro": "Priority",
+      "enterprise": "Dedicated"
+    },
+    {
+      "key": "analytics",
+      "feature": "Analytics",
+      "starter": "Basic",
+      "pro": "Advanced",
+      "enterprise": "Advanced"
+    },
+    {
+      "key": "theming",
+      "feature": "Custom theming",
+      "starter": false,
+      "pro": true,
+      "enterprise": true
+    },
+    {
+      "key": "sso",
+      "feature": "SSO & audit logs",
+      "starter": false,
+      "pro": false,
+      "enterprise": true
+    },
+    {
+      "key": "sla",
+      "feature": "SLA guarantee",
+      "starter": false,
+      "pro": false,
+      "enterprise": true
+    }
+  ],
+  "WORKSPACE_SETTINGS": [
+    {
+      "workspace": "ViteDash Studio",
+      "timezone": "utc",
+      "language": "en",
+      "plan": "Starter"
+    }
+  ]
+}

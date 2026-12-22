@@ -1,13 +1,18 @@
 services:
+  mailpit:
+    image: axllent/mailpit:latest
+    profiles: [mail]
+    ports:
+      - "127.0.0.1:8025:8025"
+    networks: [zolverz]
   db-init:
     build: .
     container_name: api-db-init
     env_file: .env
     environment:
-      - CREATE_SYSTEM_KEY=true
       - APP_ENV=development
     networks:
-      - shared
+      - zolverz
     entrypoint: python
     command: db_init.py
     profiles: [init]  # Run with: docker compose --profile init up db-init
@@ -16,42 +21,96 @@ services:
     container_name: api-db-seed
     env_file: .env
     environment:
-      - APP_ENV=development         # always the test database (dbappdev); db_seed.py refuses live
-      - SEED_STEP                   # team | users | both (default both), passed through from the shell
-      - SEED_SCALE                  # optional, e.g. 0.1 for a small step 2
+      - APP_ENV=development         # always use the development database
     networks:
-      - shared
+      - zolverz
     entrypoint: python
     command: db_seed.py
     profiles: [seed]  # Run with: docker compose --profile seed run --rm db-seed  (after db-init)
+  demo-install:
+    build: .
+    profiles: [demo]
+    env_file: .env
+    environment:
+      APP_ENV: ${DEMO_ENV:-development}
+    entrypoint: python
+    command: db_demo.py install
+    healthcheck:
+      disable: true
+    networks: [zolverz]
+  demo-reset:
+    extends: {service: demo-install}
+    profiles: [demo-reset]
+    command: db_demo.py reset
+  demo-worker:
+    extends: {service: demo-install}
+    profiles: [demo-worker]
+    command: db_demo.py watch
+    restart: unless-stopped
+  db-copy:
+    build:
+      context: .
+      args:
+        PG_CLIENT: "1"
+        PG_CLIENT_VERSION: "18"
+    container_name: api-db-copy
+    env_file: .env
+    environment:
+      - APP_ENV=development
+      - YES=1
+    networks: [zolverz]
+    entrypoint: python
+    command: db_copy.py
+    profiles: [copy]  # docker compose --profile copy run --rm db-copy
+    healthcheck:
+      disable: true
   api:
     build: .
     container_name: api
     env_file: .env
     environment:
       - APP_ENV=live
+      - PG_ADMIN_USER=
+      - PG_ADMIN_PASSWORD=
+      - DATABASE_ADMIN_URL=
     #restart: unless-stopped
     networks:
-      - shared
+      - zolverz
+  api-test:
+    extends: {service: api}
+    container_name: api-test
+    profiles: [test]
+    environment:
+      APP_ENV: development
+      ACCESS_MODE: enforce
+      CREATE_SYSTEM_KEY: "false"
+    volumes:
+      - ./tests:/app/tests:ro
+    command: python -m tests.subscriptions
+    healthcheck:
+      disable: true
   api-dev:
     build: .
     container_name: api-dev
     env_file: .env
     environment:
       - APP_ENV=development
+      - PG_ADMIN_USER=
+      - PG_ADMIN_PASSWORD=
+      - DATABASE_ADMIN_URL=
     #restart: unless-stopped
     networks:
-      - shared
-    #ports:
-    #  - "3003:8000"        # use "127.0.0.1:3003:8000" if only this machine (Postman, a proxy here) calls it
+      - zolverz
+    ports:
+      - "3003:8000"        # use "127.0.0.1:3003:8000"
     # Proxy headers are trusted only from FORWARDED_ALLOW_IPS (set it in .env; see the dockerfile)
   cloudflared-db:
     image: cloudflare/cloudflared:latest
     container_name: postgres
-    profiles: [debug]
+    profiles: [debug-tunnel]
     restart: unless-stopped
     networks:
-      - shared
+      - zolverz
     command: access tcp --hostname postgres.zolverz.com --url 0.0.0.0:5432
 
   # Local debugging only. Start with: docker compose up --build api-debug
@@ -62,26 +121,39 @@ services:
     profiles: [debug]
     container_name: api-debug
     environment:
-      WEB_CONCURRENCY: "1"   # overrides .env: one process makes breakpoints predictable
+      APP_ENV: development
+      WEB_CONCURRENCY: "1"
     command:
-      - sh
-      - -c
-      - >
-        pip install --quiet --user debugpy &&
-        exec python -Xfrozen_modules=off -m debugpy --listen 0.0.0.0:5678
-        -m uvicorn main:app --host 0.0.0.0 --port 8000
-        --proxy-headers
+      - python
+      - -Xfrozen_modules=off
+      - -m
+      - debugpy
+      - --listen
+      - 0.0.0.0:5678
+      - -m
+      - uvicorn
+      - main:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+      - --proxy-headers
     ports:
-      - "127.0.0.1:5678:5678"
+      - "127.0.0.1:${API_DEBUGGER_PORT:-5678}:5678"
+      - "127.0.0.1:${API_DEBUG_PORT:-3004}:8000"
     volumes:   # only the code, so edits apply after a restart; a new .py file in api/ needs its own line
       - ./main.py:/app/main.py:ro
       - ./config.py:/app/config.py:ro
+      - ./demo.py:/app/demo.py:ro
       - ./db.py:/app/db.py:ro
       - ./schemas.py:/app/schemas.py:ro
       - ./mcp_server.py:/app/mcp_server.py:ro
       - ./access.py:/app/access.py:ro
+      - ./crud.py:/app/crud.py:ro
+      - ./cron_job.py:/app/cron_job.py:ro
+      - ./privacy_job.py:/app/privacy_job.py:ro
       - ./routers:/app/routers:ro
 
 networks:
-  shared:
+  zolverz:
     external: true

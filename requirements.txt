@@ -7,3 +7,4 @@ pydantic-settings>=2.7
 fastapi-mcp>=0.4,<0.5   # 0.4 is the latest; 0.x versions may change between minors, so upgrade on purpose
 mcp>=1.12,<2             # fastapi-mcp 0.4 crashes with mcp 2.x
 tzdata                   # time zones for cron_job.py, also where the system has none
+debugpy>=1.8.18,<2        # VS Code attach support in the Docker image
